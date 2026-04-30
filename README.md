@@ -15,22 +15,16 @@ Deployed to a Kubernetes cluster
 The pipeline is fully automated using Jenkins and triggered via GitHub webhooks.
 
 Tech Stack
-CI/CD Tool: Jenkins
-Code Repository: GitHub
-Code Quality: SonarQube
-Containerization: Docker
-Orchestration: Kubernetes
-Local Cluster: Minikube
-Runtime: Node.js
+1. CI/CD Tool: Jenkins
+2. Code Repository: GitHub
+3. Code Quality: SonarQube
+4. Containerization: Docker
+5. Orchestration: Kubernetes
+6. Local Cluster: Minikube
+7. Runtime: Node.js
 
 CI/CD Pipeline Flow
 Developer → GitHub → Jenkins Pipeline → SonarQube → Docker → Kubernetes (Minikube)
 
 Pipeline Stages:
-Code Checkout from GitHub
-Install Dependencies
-SonarQube Scan for code quality
-Quality Gate Check (fails pipeline if issues found)
-Build Docker Image
-Push Image to DockerHub
-Deploy to Kubernetes (Minikube)
+Code Checkout from GitHub, Install Dependencies, SonarQube Scan for code quality, Quality Gate Check (fails pipeline if issues found), Build Docker Image, Push Image to DockerHub, Deploy to Kubernetes (Minikube)
